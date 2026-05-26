@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | BetterToBuy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+  <header>
+    <h1>🛍 BetterToBuy</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="orders.html">Orders</a>
+      <a href="track-order.html">Track Order</a>
+      <a id="account-link" href="login.html">Login</a>
+      <a id="logout-link" href="#" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2 class="page-title">Create Account</h2>
+      <p class="page-description">Create your account and save your details in the database.</p>
+
+      <form id="register-form" class="form-grid">
+        <div class="form-group">
+          <label for="register-name">Full Name</label>
+          <input id="register-name" name="name" type="text" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="register-email">Email</label>
+          <input id="register-email" name="email" type="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="register-password">Password</label>
+          <input id="register-password" name="password" type="password" placeholder="Create a password" required>
+        </div>
+
+        <div class="form-group">
+          <label for="register-phone">Phone</label>
+          <input id="register-phone" name="phone" type="text" placeholder="Enter phone number">
+        </div>
+
+        <div class="form-group">
+          <label for="register-address">Address</label>
+          <textarea id="register-address" name="address" rows="5" placeholder="Enter your address"></textarea>
+        </div>
+
+        <div class="form-group">
+          <button type="submit">Create Account</button>
+        </div>
+      </form>
+
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </section>
+  </main>
+
+  <script src="script.js?v=20260524"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders | BetterToBuy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="orders">
+  <header>
+    <h1>🛍 BetterToBuy</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="orders.html">Orders</a>
+      <a href="track-order.html">Track Order</a>
+      <a id="account-link" href="login.html">Login</a>
+      <a id="logout-link" href="#" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2 class="page-title">My Orders</h2>
+      <p class="page-description">Track the status of all your placed orders.</p>
+      <div id="order-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js?v=20260524"></script>
+</body>
+</html>

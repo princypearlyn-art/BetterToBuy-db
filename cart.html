@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | BetterToBuy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+  <header>
+    <h1>🛍 BetterToBuy</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="orders.html">Orders</a>
+      <a href="track-order.html">Track Order</a>
+      <a id="account-link" href="login.html">Login</a>
+      <a id="logout-link" href="#" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2 class="page-title">Your Cart</h2>
+      <p class="page-description">Review your chosen items before checkout.</p>
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <h3 id="cart-total">Total: ₹0</h3>
+        <button id="checkout-button" type="button" onclick="placeOrder()">Place Order</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js?v=20260524"></script>
+</body>
+</html>

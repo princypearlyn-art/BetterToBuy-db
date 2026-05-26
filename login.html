@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | BetterToBuy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login">
+  <header>
+    <h1>🛍 BetterToBuy</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="orders.html">Orders</a>
+      <a href="track-order.html">Track Order</a>
+      <a id="account-link" href="login.html">Login</a>
+      <a id="logout-link" href="#" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2 class="page-title">Login</h2>
+      <p class="page-description">Enter your account details to continue shopping.</p>
+
+      <form id="login-form" class="form-grid">
+        <div class="form-group">
+          <label for="login-email">Email</label>
+          <input id="login-email" name="email" type="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" placeholder="Enter your password" required>
+        </div>
+
+        <div class="form-group">
+          <button type="submit">Login</button>
+        </div>
+      </form>
+
+      <p>Don't have an account? <a href="register.html">Create one here</a>.</p>
+    </section>
+  </main>
+
+  <script src="script.js?v=20260524"></script>
+</body>
+</html>
